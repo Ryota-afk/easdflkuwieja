@@ -1,0 +1,730 @@
+[
+ {
+  "name": "Grumpig",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Grumpig",
+   "item": "Leftovers",
+   "ability": "Thick Fat",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Dazzling Gleam",
+    "Nasty Plot",
+    "Psyshock",
+    "Earth Power"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）"
+ },
+ {
+  "name": "Flygon",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Flygon",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "U-turn",
+    "Outrage",
+    "Stone Edge"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）"
+ },
+ {
+  "name": "Zangoose",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Zangoose",
+   "item": "Toxic Orb",
+   "ability": "Toxic Boost",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Quick Attack",
+    "Swords Dance",
+    "Facade",
+    "Knock Off"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）"
+ },
+ {
+  "name": "Seviper",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Seviper",
+   "item": "Life Orb",
+   "ability": "Infiltrator",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Glare",
+    "Earthquake",
+    "Giga Drain",
+    "Gunk Shot"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）"
+ },
+ {
+  "name": "Kecleon",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Kecleon",
+   "item": "Assault Vest",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Fake Out",
+    "Shadow Sneak"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen7ランダム対戦「Fast Support」）"
+ },
+ {
+  "name": "Regirock",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Regirock",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Stone Edge",
+    "Thunder Wave",
+    "Body Press",
+    "Iron Defense"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」）"
+ },
+ {
+  "name": "Regice",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Regice",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Ice Beam",
+    "Body Press",
+    "Thunderbolt",
+    "Thunder Wave"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」）・Heavy-Duty BootsはM-Dで使えないので置き換え"
+ },
+ {
+  "name": "Registeel",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Registeel",
+   "item": "Chesto Berry",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Iron Head",
+    "Body Press",
+    "Iron Defense",
+    "Rest"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）"
+ },
+ {
+  "name": "Latias",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Latias",
+   "item": "Life Orb",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Psyshock",
+    "Calm Mind",
+    "Recover"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Bulky Setup」）・Soul DewはM-Dで使えないので置き換え"
+ },
+ {
+  "name": "Latios",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Latios",
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Psyshock",
+    "Draco Meteor",
+    "Calm Mind",
+    "Recover"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）・Soul DewはM-Dで使えないので置き換え"
+ },
+ {
+  "name": "Porygon-Z",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Porygon-Z",
+   "item": "Choice Scarf",
+   "ability": "Adaptability",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Trick",
+    "Tri Attack",
+    "Shadow Ball"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）"
+ },
+ {
+  "name": "Heatran",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Heatran",
+   "item": "Air Balloon",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Heavy Slam",
+    "Magma Storm",
+    "Earth Power",
+    "Stealth Rock"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）"
+ },
+ {
+  "name": "Regigigas",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Regigigas",
+   "item": "Leftovers",
+   "ability": "Slow Start",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Sleep Talk",
+    "Rest",
+    "Knock Off",
+    "Body Slam"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）"
+ },
+ {
+  "name": "Cryogonal",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Cryogonal",
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Flash Cannon",
+    "Rapid Spin",
+    "Recover"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）・Heavy-Duty BootsはM-Dで使えないので置き換え"
+ },
+ {
+  "name": "Cobalion",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Cobalion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Iron Head",
+    "Swords Dance",
+    "Stone Edge"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Bulky Setup」）"
+ },
+ {
+  "name": "Terrakion",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Terrakion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Swords Dance",
+    "Stone Edge",
+    "Close Combat"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」）"
+ },
+ {
+  "name": "Virizion",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Virizion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Leaf Blade",
+    "Close Combat",
+    "Swords Dance",
+    "Stone Edge"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」）"
+ },
+ {
+  "name": "Greninja-Bond",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Greninja-Bond",
+   "item": "Life Orb",
+   "ability": "Battle Bond",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Gunk Shot",
+    "Dark Pulse",
+    "Hydro Pump"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）"
+ },
+ {
+  "name": "Regieleki",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Regieleki",
+   "item": "Magnet",
+   "ability": "Transistor",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Volt Switch",
+    "Rapid Spin",
+    "Explosion",
+    "Thunderbolt"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Support」）"
+ },
+ {
+  "name": "Regidrago",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Regidrago",
+   "item": "Lum Berry",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Outrage",
+    "Dragon Dance",
+    "Earthquake",
+    "Draco Meteor"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」）"
+ },
+ {
+  "name": "Grafaiai",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Grafaiai",
+   "item": "Assault Vest",
+   "ability": "Poison Touch",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Super Fang",
+    "U-turn",
+    "Gunk Shot",
+    "Knock Off"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「AV Pivot」）"
+ },
+ {
+  "name": "Flamigo",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Flamigo",
+   "item": "Choice Band",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Brave Bird",
+    "Throat Chop",
+    "Close Combat",
+    "U-turn"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）"
+ },
+ {
+  "name": "Dondozo",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Dondozo",
+   "item": "Leftovers",
+   "ability": "Unaware",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Sleep Talk",
+    "Curse",
+    "Rest",
+    "Wave Crash"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）"
+ },
+ {
+  "name": "Tatsugiri",
+  "kind": "新ポケモン",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Life Orb",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Nasty Plot",
+    "Rapid Spin",
+    "Surf",
+    "Draco Meteor"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Support」）・Heavy-Duty BootsはM-Dで使えないので置き換え"
+ },
+ {
+  "name": "Latias-Mega",
+  "kind": "新メガ",
+  "set": {
+   "species": "Latias",
+   "item": "Latiasite",
+   "ability": "Levitate",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Recover",
+    "Calm Mind",
+    "Mist Ball",
+    "Draco Meteor"
+   ],
+   "level": 50
+  },
+  "src": "記事（https://gamewith.jp/pokemon-champions/591924 めいそう要塞型。4つ目の技・性格・能力ポイントは決まり）"
+ },
+ {
+  "name": "Latios-Mega",
+  "kind": "新メガ",
+  "set": {
+   "species": "Latios",
+   "item": "Latiosite",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Luster Purge",
+    "Draco Meteor",
+    "Future Sight",
+    "Calm Mind"
+   ],
+   "level": 50
+  },
+  "src": "記事（https://gamewith.jp/pokemon-champions/591926 サイクル特殊アタッカー型。4つ目の技・性格・能力ポイントは決まり）"
+ },
+ {
+  "name": "Heatran-Mega",
+  "kind": "新メガ",
+  "set": {
+   "species": "Heatran",
+   "item": "Heatranite",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Lava Plume",
+    "Earth Power",
+    "Heavy Slam",
+    "Stealth Rock"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）"
+ },
+ {
+  "name": "Tatsugiri-Curly-Mega",
+  "kind": "新メガ",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Tatsugirinite",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Rapid Spin",
+    "Surf",
+    "Nasty Plot"
+   ],
+   "level": 50
+  },
+  "src": "決まり（gen9ランダム対戦「Fast Support」）"
+ }
+]

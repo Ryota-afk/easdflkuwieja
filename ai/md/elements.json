@@ -1,0 +1,2816 @@
+[
+ {
+  "id": 0,
+  "kind": "poke",
+  "name": "Grumpig",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）",
+  "set": {
+   "species": "Grumpig",
+   "item": "Leftovers",
+   "ability": "Thick Fat",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Dazzling Gleam",
+    "Nasty Plot",
+    "Psyshock",
+    "Earth Power"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 1,
+  "kind": "poke",
+  "name": "Grumpig",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）",
+  "set": {
+   "species": "Grumpig",
+   "item": "Leftovers",
+   "ability": "Thick Fat",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Psychic",
+    "Nasty Plot",
+    "Focus Blast",
+    "Shadow Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 2,
+  "kind": "poke",
+  "name": "Flygon",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Flygon",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "U-turn",
+    "Outrage",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 3,
+  "kind": "poke",
+  "name": "Zangoose",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Zangoose",
+   "item": "Toxic Orb",
+   "ability": "Toxic Boost",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Quick Attack",
+    "Swords Dance",
+    "Facade",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 4,
+  "kind": "poke",
+  "name": "Seviper",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Seviper",
+   "item": "Life Orb",
+   "ability": "Infiltrator",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Glare",
+    "Earthquake",
+    "Giga Drain",
+    "Gunk Shot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 5,
+  "kind": "poke",
+  "name": "Seviper",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）",
+  "set": {
+   "species": "Seviper",
+   "item": "Leftovers",
+   "ability": "Shed Skin",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Earthquake",
+    "Gunk Shot",
+    "Trailblaze",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 6,
+  "kind": "poke",
+  "name": "Kecleon",
+  "src": "決まり（gen7ランダム対戦「Fast Support」）",
+  "set": {
+   "species": "Kecleon",
+   "item": "Assault Vest",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Fake Out",
+    "Shadow Sneak"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 7,
+  "kind": "poke",
+  "name": "Kecleon",
+  "src": "決まり（gen7ランダム対戦「Bulky Attacker」）",
+  "set": {
+   "species": "Kecleon",
+   "item": "Leftovers",
+   "ability": "Protean",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Stealth Rock",
+    "Thunder Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 8,
+  "kind": "poke",
+  "name": "Regirock",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」）",
+  "set": {
+   "species": "Regirock",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Stone Edge",
+    "Thunder Wave",
+    "Body Press",
+    "Iron Defense"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 9,
+  "kind": "poke",
+  "name": "Regirock",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）",
+  "set": {
+   "species": "Regirock",
+   "item": "Chesto Berry",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Body Press",
+    "Curse",
+    "Stone Edge",
+    "Rest"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 10,
+  "kind": "poke",
+  "name": "Regice",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」）・Heavy-Duty BootsはM-Dで使えないので置き換え",
+  "set": {
+   "species": "Regice",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Ice Beam",
+    "Body Press",
+    "Thunderbolt",
+    "Thunder Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 11,
+  "kind": "poke",
+  "name": "Registeel",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）",
+  "set": {
+   "species": "Registeel",
+   "item": "Chesto Berry",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Iron Head",
+    "Body Press",
+    "Iron Defense",
+    "Rest"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 12,
+  "kind": "poke",
+  "name": "Registeel",
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）",
+  "set": {
+   "species": "Registeel",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Iron Head",
+    "Body Press",
+    "Stealth Rock",
+    "Thunder Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 13,
+  "kind": "poke",
+  "name": "Latias",
+  "src": "決まり（gen9ランダム対戦「Fast Bulky Setup」）・Soul DewはM-Dで使えないので置き換え",
+  "set": {
+   "species": "Latias",
+   "item": "Life Orb",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Psyshock",
+    "Calm Mind",
+    "Recover"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 14,
+  "kind": "poke",
+  "name": "Latios",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）・Soul DewはM-Dで使えないので置き換え",
+  "set": {
+   "species": "Latios",
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Psyshock",
+    "Draco Meteor",
+    "Calm Mind",
+    "Recover"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 15,
+  "kind": "poke",
+  "name": "Latios",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Latios",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Flip Turn",
+    "Draco Meteor",
+    "Aura Sphere",
+    "Luster Purge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 16,
+  "kind": "poke",
+  "name": "Porygon-Z",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Porygon-Z",
+   "item": "Choice Scarf",
+   "ability": "Adaptability",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Trick",
+    "Tri Attack",
+    "Shadow Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 17,
+  "kind": "poke",
+  "name": "Heatran",
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）",
+  "set": {
+   "species": "Heatran",
+   "item": "Air Balloon",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Heavy Slam",
+    "Magma Storm",
+    "Earth Power",
+    "Stealth Rock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 18,
+  "kind": "poke",
+  "name": "Regigigas",
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）",
+  "set": {
+   "species": "Regigigas",
+   "item": "Leftovers",
+   "ability": "Slow Start",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Sleep Talk",
+    "Rest",
+    "Knock Off",
+    "Body Slam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 19,
+  "kind": "poke",
+  "name": "Regigigas",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」）",
+  "set": {
+   "species": "Regigigas",
+   "item": "Leftovers",
+   "ability": "Slow Start",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Protect",
+    "Knock Off",
+    "Body Slam",
+    "Substitute"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 20,
+  "kind": "poke",
+  "name": "Cryogonal",
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）・Heavy-Duty BootsはM-Dで使えないので置き換え",
+  "set": {
+   "species": "Cryogonal",
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Flash Cannon",
+    "Rapid Spin",
+    "Recover"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 21,
+  "kind": "poke",
+  "name": "Cobalion",
+  "src": "決まり（gen9ランダム対戦「Fast Bulky Setup」）",
+  "set": {
+   "species": "Cobalion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Iron Head",
+    "Swords Dance",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 22,
+  "kind": "poke",
+  "name": "Cobalion",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）",
+  "set": {
+   "species": "Cobalion",
+   "item": "Leftovers",
+   "ability": "Justified",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Calm Mind",
+    "Aura Sphere",
+    "Vacuum Wave",
+    "Flash Cannon"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 23,
+  "kind": "poke",
+  "name": "Terrakion",
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」）",
+  "set": {
+   "species": "Terrakion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Swords Dance",
+    "Stone Edge",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 24,
+  "kind": "poke",
+  "name": "Terrakion",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」）",
+  "set": {
+   "species": "Terrakion",
+   "item": "Choice Band",
+   "ability": "Justified",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Close Combat",
+    "Stone Edge",
+    "Earthquake",
+    "Quick Attack"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 25,
+  "kind": "poke",
+  "name": "Virizion",
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」）",
+  "set": {
+   "species": "Virizion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Leaf Blade",
+    "Close Combat",
+    "Swords Dance",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 26,
+  "kind": "poke",
+  "name": "Greninja-Bond",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Greninja-Bond",
+   "item": "Life Orb",
+   "ability": "Battle Bond",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Gunk Shot",
+    "Dark Pulse",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 27,
+  "kind": "poke",
+  "name": "Regieleki",
+  "src": "決まり（gen9ランダム対戦「Fast Support」）",
+  "set": {
+   "species": "Regieleki",
+   "item": "Magnet",
+   "ability": "Transistor",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Volt Switch",
+    "Rapid Spin",
+    "Explosion",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 28,
+  "kind": "poke",
+  "name": "Regidrago",
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」）",
+  "set": {
+   "species": "Regidrago",
+   "item": "Lum Berry",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Outrage",
+    "Dragon Dance",
+    "Earthquake",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 29,
+  "kind": "poke",
+  "name": "Regidrago",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Regidrago",
+   "item": "Choice Scarf",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dragon Energy",
+    "Draco Meteor",
+    "Earthquake",
+    "Outrage"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 30,
+  "kind": "poke",
+  "name": "Grafaiai",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」）",
+  "set": {
+   "species": "Grafaiai",
+   "item": "Assault Vest",
+   "ability": "Poison Touch",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Super Fang",
+    "U-turn",
+    "Gunk Shot",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 31,
+  "kind": "poke",
+  "name": "Grafaiai",
+  "src": "決まり（gen9ランダム対戦「Fast Support」）・Heavy-Duty BootsはM-Dで使えないので置き換え",
+  "set": {
+   "species": "Grafaiai",
+   "item": "Life Orb",
+   "ability": "Prankster",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Encore",
+    "Knock Off",
+    "Parting Shot",
+    "Gunk Shot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 32,
+  "kind": "poke",
+  "name": "Flamigo",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」）",
+  "set": {
+   "species": "Flamigo",
+   "item": "Choice Band",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Brave Bird",
+    "Throat Chop",
+    "Close Combat",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 33,
+  "kind": "poke",
+  "name": "Flamigo",
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」）",
+  "set": {
+   "species": "Flamigo",
+   "item": "Life Orb",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Swords Dance",
+    "Brave Bird",
+    "Close Combat",
+    "Roost"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 34,
+  "kind": "poke",
+  "name": "Dondozo",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」）",
+  "set": {
+   "species": "Dondozo",
+   "item": "Leftovers",
+   "ability": "Unaware",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Sleep Talk",
+    "Curse",
+    "Rest",
+    "Wave Crash"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 35,
+  "kind": "poke",
+  "name": "Tatsugiri",
+  "src": "決まり（gen9ランダム対戦「Fast Support」）・Heavy-Duty BootsはM-Dで使えないので置き換え",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Life Orb",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Nasty Plot",
+    "Rapid Spin",
+    "Surf",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 36,
+  "kind": "poke",
+  "name": "Tatsugiri",
+  "src": "決まり（gen9ランダム対戦「Fast Support」）・Heavy-Duty BootsはM-Dで使えないので置き換え",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Life Orb",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Rapid Spin",
+    "Hydro Pump",
+    "Draco Meteor",
+    "Nasty Plot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 37,
+  "kind": "poke",
+  "name": "Latias-Mega",
+  "src": "記事（https://gamewith.jp/pokemon-champions/591924 めいそう要塞型。4つ目の技・性格・能力ポイントは決まり）",
+  "set": {
+   "species": "Latias",
+   "item": "Latiasite",
+   "ability": "Levitate",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Recover",
+    "Calm Mind",
+    "Mist Ball",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 38,
+  "kind": "poke",
+  "name": "Latios-Mega",
+  "src": "記事（https://gamewith.jp/pokemon-champions/591926 サイクル特殊アタッカー型。4つ目の技・性格・能力ポイントは決まり）",
+  "set": {
+   "species": "Latios",
+   "item": "Latiosite",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Luster Purge",
+    "Draco Meteor",
+    "Future Sight",
+    "Calm Mind"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 39,
+  "kind": "poke",
+  "name": "Heatran-Mega",
+  "src": "決まり（gen9ランダム対戦「Bulky Support」）",
+  "set": {
+   "species": "Heatran",
+   "item": "Heatranite",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Lava Plume",
+    "Earth Power",
+    "Heavy Slam",
+    "Stealth Rock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 40,
+  "kind": "poke",
+  "name": "Tatsugiri-Curly-Mega",
+  "src": "決まり（gen9ランダム対戦「Fast Support」）",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Tatsugirinite",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Rapid Spin",
+    "Surf",
+    "Nasty Plot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 41,
+  "kind": "poke",
+  "name": "Tatsugiri-Curly-Mega",
+  "src": "決まり（gen9ランダム対戦「Fast Support」）",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Tatsugirinite",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Nasty Plot",
+    "Rapid Spin",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 42,
+  "kind": "item",
+  "name": "ミミッキュ（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "lifeorb",
+  "set": {
+   "species": "mimikyu",
+   "item": "Mirror Herb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "playrough",
+    "shadowsneak",
+    "shadowclaw",
+    "swordsdance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 43,
+  "kind": "item",
+  "name": "イダイトウ（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Mirror Herb",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "aquajet",
+    "flipturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 44,
+  "kind": "item",
+  "name": "ミミッキュ（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "lifeorb",
+  "set": {
+   "species": "mimikyu",
+   "item": "Mirror Herb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "playrough",
+    "woodhammer",
+    "swordsdance",
+    "shadowsneak"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 45,
+  "kind": "item",
+  "name": "ドリュウズ（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "lifeorb",
+  "set": {
+   "species": "excadrill",
+   "item": "Mirror Herb",
+   "ability": "sandrush",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 9,
+    "spa": 0,
+    "spd": 0,
+    "spe": 25
+   },
+   "moves": [
+    "earthquake",
+    "rockslide",
+    "ironhead",
+    "swordsdance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 46,
+  "kind": "item",
+  "name": "エースバーン（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "widelens",
+  "set": {
+   "species": "cinderace",
+   "item": "Mirror Herb",
+   "ability": "libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "pyroball",
+    "highjumpkick",
+    "gunkshot",
+    "suckerpunch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 47,
+  "kind": "item",
+  "name": "ミミッキュ（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "fairyfeather",
+  "set": {
+   "species": "mimikyu",
+   "item": "Mirror Herb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 29,
+    "atk": 32,
+    "def": 5,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "shadowsneak",
+    "playrough",
+    "curse",
+    "trickroom"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 48,
+  "kind": "item",
+  "name": "イダイトウ（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Mirror Herb",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 49,
+  "kind": "item",
+  "name": "ガブリアス（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "choicescarf",
+  "set": {
+   "species": "garchomp",
+   "item": "Mirror Herb",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "outrage",
+    "earthquake",
+    "rockslide",
+    "stealthrock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 50,
+  "kind": "item",
+  "name": "カバルドン（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "rockyhelmet",
+  "set": {
+   "species": "hippowdon",
+   "item": "Mirror Herb",
+   "ability": "sandstream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "icefang",
+    "yawn",
+    "slackoff"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 51,
+  "kind": "item",
+  "name": "ギルガルド（Mirror Herb）",
+  "item": "Mirror Herb",
+  "from": "focussash",
+  "set": {
+   "species": "Aegislash",
+   "item": "Mirror Herb",
+   "ability": "stancechange",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "poltergeist",
+    "closecombat",
+    "shadowsneak",
+    "swordsdance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 52,
+  "kind": "item",
+  "name": "ミミッキュ（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "lifeorb",
+  "set": {
+   "species": "mimikyu",
+   "item": "Adrenaline Orb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "playrough",
+    "shadowsneak",
+    "shadowclaw",
+    "swordsdance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 53,
+  "kind": "item",
+  "name": "イダイトウ（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Adrenaline Orb",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "aquajet",
+    "flipturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 54,
+  "kind": "item",
+  "name": "ミミッキュ（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "lifeorb",
+  "set": {
+   "species": "mimikyu",
+   "item": "Adrenaline Orb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "playrough",
+    "woodhammer",
+    "swordsdance",
+    "shadowsneak"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 55,
+  "kind": "item",
+  "name": "ドリュウズ（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "lifeorb",
+  "set": {
+   "species": "excadrill",
+   "item": "Adrenaline Orb",
+   "ability": "sandrush",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 9,
+    "spa": 0,
+    "spd": 0,
+    "spe": 25
+   },
+   "moves": [
+    "earthquake",
+    "rockslide",
+    "ironhead",
+    "swordsdance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 56,
+  "kind": "item",
+  "name": "エースバーン（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "widelens",
+  "set": {
+   "species": "cinderace",
+   "item": "Adrenaline Orb",
+   "ability": "libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "pyroball",
+    "highjumpkick",
+    "gunkshot",
+    "suckerpunch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 57,
+  "kind": "item",
+  "name": "ミミッキュ（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "fairyfeather",
+  "set": {
+   "species": "mimikyu",
+   "item": "Adrenaline Orb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 29,
+    "atk": 32,
+    "def": 5,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "shadowsneak",
+    "playrough",
+    "curse",
+    "trickroom"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 58,
+  "kind": "item",
+  "name": "イダイトウ（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Adrenaline Orb",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 59,
+  "kind": "item",
+  "name": "ガブリアス（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "choicescarf",
+  "set": {
+   "species": "garchomp",
+   "item": "Adrenaline Orb",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "outrage",
+    "earthquake",
+    "rockslide",
+    "stealthrock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 60,
+  "kind": "item",
+  "name": "カバルドン（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "rockyhelmet",
+  "set": {
+   "species": "hippowdon",
+   "item": "Adrenaline Orb",
+   "ability": "sandstream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "icefang",
+    "yawn",
+    "slackoff"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 61,
+  "kind": "item",
+  "name": "ギルガルド（Adrenaline Orb）",
+  "item": "Adrenaline Orb",
+  "from": "focussash",
+  "set": {
+   "species": "Aegislash",
+   "item": "Adrenaline Orb",
+   "ability": "stancechange",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "poltergeist",
+    "closecombat",
+    "shadowsneak",
+    "swordsdance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 62,
+  "kind": "item",
+  "name": "イダイトウ（Choice Band）",
+  "item": "Choice Band",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Choice Band",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "aquajet",
+    "flipturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 63,
+  "kind": "item",
+  "name": "エースバーン（Choice Band）",
+  "item": "Choice Band",
+  "from": "widelens",
+  "set": {
+   "species": "cinderace",
+   "item": "Choice Band",
+   "ability": "libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "pyroball",
+    "highjumpkick",
+    "gunkshot",
+    "suckerpunch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 64,
+  "kind": "item",
+  "name": "イダイトウ（Choice Band）",
+  "item": "Choice Band",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Choice Band",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 65,
+  "kind": "item",
+  "name": "セグレイブ（Choice Band）",
+  "item": "Choice Band",
+  "from": "lifeorb",
+  "set": {
+   "species": "baxcalibur",
+   "item": "Choice Band",
+   "ability": "thermalexchange",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "iceshard",
+    "glaiverush",
+    "earthquake",
+    "iciclecrash"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 66,
+  "kind": "item",
+  "name": "ガブリアス（Choice Band）",
+  "item": "Choice Band",
+  "from": "choicescarf",
+  "set": {
+   "species": "garchomp",
+   "item": "Choice Band",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "outrage",
+    "earthquake",
+    "rockslide",
+    "poisonjab"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 67,
+  "kind": "item",
+  "name": "ローブシン（Choice Band）",
+  "item": "Choice Band",
+  "from": "lifeorb",
+  "set": {
+   "species": "conkeldurr",
+   "item": "Choice Band",
+   "ability": "sheerforce",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "firepunch",
+    "poisonjab",
+    "icepunch",
+    "machpunch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 68,
+  "kind": "item",
+  "name": "イダイトウ（Choice Band）",
+  "item": "Choice Band",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Choice Band",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "aquajet",
+    "flipturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 69,
+  "kind": "item",
+  "name": "イダイトウ（Choice Band）",
+  "item": "Choice Band",
+  "from": "mysticwater",
+  "set": {
+   "species": "Basculegion",
+   "item": "Choice Band",
+   "ability": "adaptability",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 9,
+    "atk": 31,
+    "def": 7,
+    "spa": 0,
+    "spd": 19,
+    "spe": 0
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 70,
+  "kind": "item",
+  "name": "マスカーニャ（Choice Band）",
+  "item": "Choice Band",
+  "from": "lifeorb",
+  "set": {
+   "species": "meowscarada",
+   "item": "Choice Band",
+   "ability": "protean",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "thunderpunch",
+    "foulplay",
+    "suckerpunch",
+    "tripleaxel"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 71,
+  "kind": "item",
+  "name": "マスカーニャ（Choice Band）",
+  "item": "Choice Band",
+  "from": "lifeorb",
+  "set": {
+   "species": "meowscarada",
+   "item": "Choice Band",
+   "ability": "protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "flowertrick",
+    "foulplay",
+    "playrough",
+    "suckerpunch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 72,
+  "kind": "item",
+  "name": "イダイトウ（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Assault Vest",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "aquajet",
+    "flipturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 73,
+  "kind": "item",
+  "name": "エースバーン（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "widelens",
+  "set": {
+   "species": "cinderace",
+   "item": "Assault Vest",
+   "ability": "libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "pyroball",
+    "highjumpkick",
+    "gunkshot",
+    "suckerpunch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 74,
+  "kind": "item",
+  "name": "イダイトウ（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "choicescarf",
+  "set": {
+   "species": "Basculegion",
+   "item": "Assault Vest",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 75,
+  "kind": "item",
+  "name": "セグレイブ（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "lifeorb",
+  "set": {
+   "species": "baxcalibur",
+   "item": "Assault Vest",
+   "ability": "thermalexchange",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "iceshard",
+    "glaiverush",
+    "earthquake",
+    "iciclecrash"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 76,
+  "kind": "item",
+  "name": "サザンドラ（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "choicescarf",
+  "set": {
+   "species": "hydreigon",
+   "item": "Assault Vest",
+   "ability": "levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "darkpulse",
+    "dracometeor",
+    "flamethrower",
+    "uturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 77,
+  "kind": "item",
+  "name": "ペリッパー（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "damprock",
+  "set": {
+   "species": "pelipper",
+   "item": "Assault Vest",
+   "ability": "drizzle",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 3,
+    "spa": 15,
+    "spd": 16,
+    "spe": 0
+   },
+   "moves": [
+    "surf",
+    "hurricane",
+    "icebeam",
+    "uturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 78,
+  "kind": "item",
+  "name": "サザンドラ（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "choicescarf",
+  "set": {
+   "species": "hydreigon",
+   "item": "Assault Vest",
+   "ability": "levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 2,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "dracometeor",
+    "darkpulse",
+    "flamethrower",
+    "uturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 79,
+  "kind": "item",
+  "name": "ブリジュラス（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "choicescarf",
+  "set": {
+   "species": "archaludon",
+   "item": "Assault Vest",
+   "ability": "sturdy",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "dracometeor",
+    "flashcannon",
+    "thunderbolt",
+    "darkpulse"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 80,
+  "kind": "item",
+  "name": "ブリジュラス（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "whiteherb",
+  "set": {
+   "species": "archaludon",
+   "item": "Assault Vest",
+   "ability": "sturdy",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "dracometeor",
+    "flashcannon",
+    "thunderbolt",
+    "aurasphere"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 81,
+  "kind": "item",
+  "name": "ガブリアス（Assault Vest）",
+  "item": "Assault Vest",
+  "from": "choicescarf",
+  "set": {
+   "species": "garchomp",
+   "item": "Assault Vest",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "outrage",
+    "earthquake",
+    "rockslide",
+    "poisonjab"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 82,
+  "kind": "item",
+  "name": "ミミッキュ（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "fairyfeather",
+  "set": {
+   "species": "mimikyu",
+   "item": "Weakness Policy",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 29,
+    "atk": 32,
+    "def": 5,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "shadowsneak",
+    "playrough",
+    "curse",
+    "trickroom"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 83,
+  "kind": "item",
+  "name": "カバルドン（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "rockyhelmet",
+  "set": {
+   "species": "hippowdon",
+   "item": "Weakness Policy",
+   "ability": "sandstream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "icefang",
+    "yawn",
+    "slackoff"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 84,
+  "kind": "item",
+  "name": "バンギラス（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "smoothrock",
+  "set": {
+   "species": "tyranitar",
+   "item": "Weakness Policy",
+   "ability": "sandstream",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 12,
+    "spe": 22
+   },
+   "moves": [
+    "rocktomb",
+    "knockoff",
+    "stealthrock",
+    "taunt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 85,
+  "kind": "item",
+  "name": "ハッサム（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "rockyhelmet",
+  "set": {
+   "species": "scizor",
+   "item": "Weakness Policy",
+   "ability": "technician",
+   "nature": "Brave",
+   "evs": {
+    "hp": 32,
+    "atk": 1,
+    "def": 32,
+    "spa": 0,
+    "spd": 1,
+    "spe": 0
+   },
+   "moves": [
+    "bulletpunch",
+    "knockoff",
+    "roost",
+    "uturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 86,
+  "kind": "item",
+  "name": "アシレーヌ（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "sitrusberry",
+  "set": {
+   "species": "primarina",
+   "item": "Weakness Policy",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 9,
+    "spa": 9,
+    "spd": 10,
+    "spe": 6
+   },
+   "moves": [
+    "moonblast",
+    "surf",
+    "aquajet",
+    "perishsong"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 87,
+  "kind": "item",
+  "name": "カバルドン（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "sitrusberry",
+  "set": {
+   "species": "hippowdon",
+   "item": "Weakness Policy",
+   "ability": "sandstream",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 6,
+    "spa": 0,
+    "spd": 28,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "icefang",
+    "stealthrock",
+    "yawn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 88,
+  "kind": "item",
+  "name": "カバルドン（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "rockyhelmet",
+  "set": {
+   "species": "hippowdon",
+   "item": "Weakness Policy",
+   "ability": "sandstream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 22,
+    "spa": 0,
+    "spd": 12,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "yawn",
+    "icefang",
+    "slackoff"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 89,
+  "kind": "item",
+  "name": "アシレーヌ（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "sitrusberry",
+  "set": {
+   "species": "primarina",
+   "item": "Weakness Policy",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 20,
+    "spa": 14,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "surf",
+    "moonblast",
+    "encore",
+    "aquajet"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 90,
+  "kind": "item",
+  "name": "カバルドン（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "smoothrock",
+  "set": {
+   "species": "hippowdon",
+   "item": "Weakness Policy",
+   "ability": "sandstream",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 1,
+    "spa": 0,
+    "spd": 32,
+    "spe": 1
+   },
+   "moves": [
+    "earthquake",
+    "yawn",
+    "stealthrock",
+    "stoneedge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 91,
+  "kind": "item",
+  "name": "ブリジュラス（Weakness Policy）",
+  "item": "Weakness Policy",
+  "from": "leftovers",
+  "set": {
+   "species": "archaludon",
+   "item": "Weakness Policy",
+   "ability": "stamina",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 31,
+    "spe": 3
+   },
+   "moves": [
+    "dracometeor",
+    "thunderbolt",
+    "stealthrock",
+    "roar"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 92,
+  "kind": "item",
+  "name": "サザンドラ（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "choicescarf",
+  "set": {
+   "species": "hydreigon",
+   "item": "Choice Specs",
+   "ability": "levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "darkpulse",
+    "dracometeor",
+    "flamethrower",
+    "uturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 93,
+  "kind": "item",
+  "name": "ペリッパー（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "damprock",
+  "set": {
+   "species": "pelipper",
+   "item": "Choice Specs",
+   "ability": "drizzle",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 3,
+    "spa": 15,
+    "spd": 16,
+    "spe": 0
+   },
+   "moves": [
+    "surf",
+    "hurricane",
+    "icebeam",
+    "uturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 94,
+  "kind": "item",
+  "name": "サザンドラ（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "choicescarf",
+  "set": {
+   "species": "hydreigon",
+   "item": "Choice Specs",
+   "ability": "levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 2,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "dracometeor",
+    "darkpulse",
+    "flamethrower",
+    "uturn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 95,
+  "kind": "item",
+  "name": "ブリジュラス（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "choicescarf",
+  "set": {
+   "species": "archaludon",
+   "item": "Choice Specs",
+   "ability": "sturdy",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "dracometeor",
+    "flashcannon",
+    "thunderbolt",
+    "darkpulse"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 96,
+  "kind": "item",
+  "name": "ブリジュラス（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "whiteherb",
+  "set": {
+   "species": "archaludon",
+   "item": "Choice Specs",
+   "ability": "sturdy",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "dracometeor",
+    "flashcannon",
+    "thunderbolt",
+    "aurasphere"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 97,
+  "kind": "item",
+  "name": "ヒスイヌメルゴン（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "shucaberry",
+  "set": {
+   "species": "Goodra-Hisui",
+   "item": "Choice Specs",
+   "ability": "gooey",
+   "nature": "Modest",
+   "evs": {
+    "hp": 20,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 14
+   },
+   "moves": [
+    "flashcannon",
+    "icebeam",
+    "thunderbolt",
+    "flamethrower"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 98,
+  "kind": "item",
+  "name": "ブリジュラス（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "expertbelt",
+  "set": {
+   "species": "archaludon",
+   "item": "Choice Specs",
+   "ability": "stamina",
+   "nature": "Modest",
+   "evs": {
+    "hp": 30,
+    "atk": 0,
+    "def": 0,
+    "spa": 25,
+    "spd": 1,
+    "spe": 10
+   },
+   "moves": [
+    "dracometeor",
+    "flashcannon",
+    "thunderbolt",
+    "darkpulse"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 99,
+  "kind": "item",
+  "name": "ガラルヤドキング（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "shucaberry",
+  "set": {
+   "species": "Slowking-Galar",
+   "item": "Choice Specs",
+   "ability": "regenerator",
+   "nature": "Modest",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 3,
+    "spe": 0
+   },
+   "moves": [
+    "psychicnoise",
+    "sludgebomb",
+    "flamethrower",
+    "icebeam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 100,
+  "kind": "item",
+  "name": "ゲッコウガ（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "focussash",
+  "set": {
+   "species": "greninja",
+   "item": "Choice Specs",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "darkpulse",
+    "surf",
+    "counter",
+    "watershuriken"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "id": 101,
+  "kind": "item",
+  "name": "ブリジュラス（Choice Specs）",
+  "item": "Choice Specs",
+  "from": "choicescarf",
+  "set": {
+   "species": "archaludon",
+   "item": "Choice Specs",
+   "ability": "sturdy",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "thunderbolt",
+    "flashcannon",
+    "dracometeor",
+    "darkpulse"
+   ],
+   "level": 50
+  }
+ }
+]

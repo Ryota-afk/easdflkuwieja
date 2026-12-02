@@ -1,0 +1,1322 @@
+[
+ {
+  "fid": 0,
+  "kind": "poke",
+  "name": "Grumpig",
+  "elements": [
+   0
+  ],
+  "set": {
+   "species": "Grumpig",
+   "item": "Leftovers",
+   "ability": "Thick Fat",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Dazzling Gleam",
+    "Nasty Plot",
+    "Psyshock",
+    "Earth Power"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 1,
+  "kind": "poke",
+  "name": "Grumpig",
+  "elements": [
+   1
+  ],
+  "set": {
+   "species": "Grumpig",
+   "item": "Leftovers",
+   "ability": "Thick Fat",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Psychic",
+    "Nasty Plot",
+    "Focus Blast",
+    "Shadow Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 2,
+  "kind": "poke",
+  "name": "Flygon",
+  "elements": [
+   2
+  ],
+  "set": {
+   "species": "Flygon",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "U-turn",
+    "Outrage",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 3,
+  "kind": "poke",
+  "name": "Zangoose",
+  "elements": [
+   3
+  ],
+  "set": {
+   "species": "Zangoose",
+   "item": "Toxic Orb",
+   "ability": "Toxic Boost",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Quick Attack",
+    "Swords Dance",
+    "Facade",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 4,
+  "kind": "poke",
+  "name": "Seviper",
+  "elements": [
+   4
+  ],
+  "set": {
+   "species": "Seviper",
+   "item": "Life Orb",
+   "ability": "Infiltrator",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Glare",
+    "Earthquake",
+    "Giga Drain",
+    "Gunk Shot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 5,
+  "kind": "poke",
+  "name": "Seviper",
+  "elements": [
+   5
+  ],
+  "set": {
+   "species": "Seviper",
+   "item": "Leftovers",
+   "ability": "Shed Skin",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Earthquake",
+    "Gunk Shot",
+    "Trailblaze",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 6,
+  "kind": "poke",
+  "name": "Kecleon",
+  "elements": [
+   6
+  ],
+  "set": {
+   "species": "Kecleon",
+   "item": "Assault Vest",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Fake Out",
+    "Shadow Sneak"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 7,
+  "kind": "poke",
+  "name": "Kecleon",
+  "elements": [
+   7
+  ],
+  "set": {
+   "species": "Kecleon",
+   "item": "Leftovers",
+   "ability": "Protean",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Stealth Rock",
+    "Thunder Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 8,
+  "kind": "poke",
+  "name": "Regirock",
+  "elements": [
+   8
+  ],
+  "set": {
+   "species": "Regirock",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Stone Edge",
+    "Thunder Wave",
+    "Body Press",
+    "Iron Defense"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 9,
+  "kind": "poke",
+  "name": "Regirock",
+  "elements": [
+   9
+  ],
+  "set": {
+   "species": "Regirock",
+   "item": "Chesto Berry",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Body Press",
+    "Curse",
+    "Stone Edge",
+    "Rest"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 10,
+  "kind": "poke",
+  "name": "Regice",
+  "elements": [
+   10
+  ],
+  "set": {
+   "species": "Regice",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Ice Beam",
+    "Body Press",
+    "Thunderbolt",
+    "Thunder Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 11,
+  "kind": "poke",
+  "name": "Registeel",
+  "elements": [
+   11
+  ],
+  "set": {
+   "species": "Registeel",
+   "item": "Chesto Berry",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Iron Head",
+    "Body Press",
+    "Iron Defense",
+    "Rest"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 12,
+  "kind": "poke",
+  "name": "Registeel",
+  "elements": [
+   12
+  ],
+  "set": {
+   "species": "Registeel",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Iron Head",
+    "Body Press",
+    "Stealth Rock",
+    "Thunder Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 13,
+  "kind": "poke",
+  "name": "Latias",
+  "elements": [
+   13
+  ],
+  "set": {
+   "species": "Latias",
+   "item": "Life Orb",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Psyshock",
+    "Calm Mind",
+    "Recover"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 14,
+  "kind": "poke",
+  "name": "Latios",
+  "elements": [
+   14
+  ],
+  "set": {
+   "species": "Latios",
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Psyshock",
+    "Draco Meteor",
+    "Calm Mind",
+    "Recover"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 15,
+  "kind": "poke",
+  "name": "Latios",
+  "elements": [
+   15
+  ],
+  "set": {
+   "species": "Latios",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Flip Turn",
+    "Draco Meteor",
+    "Aura Sphere",
+    "Luster Purge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 16,
+  "kind": "poke",
+  "name": "Porygon-Z",
+  "elements": [
+   16
+  ],
+  "set": {
+   "species": "Porygon-Z",
+   "item": "Choice Scarf",
+   "ability": "Adaptability",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Trick",
+    "Tri Attack",
+    "Shadow Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 17,
+  "kind": "poke",
+  "name": "Heatran",
+  "elements": [
+   17
+  ],
+  "set": {
+   "species": "Heatran",
+   "item": "Air Balloon",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Heavy Slam",
+    "Magma Storm",
+    "Earth Power",
+    "Stealth Rock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 18,
+  "kind": "poke",
+  "name": "Regigigas",
+  "elements": [
+   18
+  ],
+  "set": {
+   "species": "Regigigas",
+   "item": "Leftovers",
+   "ability": "Slow Start",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Sleep Talk",
+    "Rest",
+    "Knock Off",
+    "Body Slam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 19,
+  "kind": "poke",
+  "name": "Regigigas",
+  "elements": [
+   19
+  ],
+  "set": {
+   "species": "Regigigas",
+   "item": "Leftovers",
+   "ability": "Slow Start",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Protect",
+    "Knock Off",
+    "Body Slam",
+    "Substitute"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 20,
+  "kind": "poke",
+  "name": "Cryogonal",
+  "elements": [
+   20
+  ],
+  "set": {
+   "species": "Cryogonal",
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Flash Cannon",
+    "Rapid Spin",
+    "Recover"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 21,
+  "kind": "poke",
+  "name": "Cobalion",
+  "elements": [
+   21
+  ],
+  "set": {
+   "species": "Cobalion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Iron Head",
+    "Swords Dance",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 22,
+  "kind": "poke",
+  "name": "Cobalion",
+  "elements": [
+   22
+  ],
+  "set": {
+   "species": "Cobalion",
+   "item": "Leftovers",
+   "ability": "Justified",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Calm Mind",
+    "Aura Sphere",
+    "Vacuum Wave",
+    "Flash Cannon"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 23,
+  "kind": "poke",
+  "name": "Terrakion",
+  "elements": [
+   23
+  ],
+  "set": {
+   "species": "Terrakion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Swords Dance",
+    "Stone Edge",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 24,
+  "kind": "poke",
+  "name": "Terrakion",
+  "elements": [
+   24
+  ],
+  "set": {
+   "species": "Terrakion",
+   "item": "Choice Band",
+   "ability": "Justified",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Close Combat",
+    "Stone Edge",
+    "Earthquake",
+    "Quick Attack"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 25,
+  "kind": "poke",
+  "name": "Virizion",
+  "elements": [
+   25
+  ],
+  "set": {
+   "species": "Virizion",
+   "item": "Life Orb",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Leaf Blade",
+    "Close Combat",
+    "Swords Dance",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 26,
+  "kind": "poke",
+  "name": "Greninja-Bond",
+  "elements": [
+   26
+  ],
+  "set": {
+   "species": "Greninja-Bond",
+   "item": "Life Orb",
+   "ability": "Battle Bond",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Gunk Shot",
+    "Dark Pulse",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 27,
+  "kind": "poke",
+  "name": "Regieleki",
+  "elements": [
+   27
+  ],
+  "set": {
+   "species": "Regieleki",
+   "item": "Magnet",
+   "ability": "Transistor",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Volt Switch",
+    "Rapid Spin",
+    "Explosion",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 28,
+  "kind": "poke",
+  "name": "Regidrago",
+  "elements": [
+   28
+  ],
+  "set": {
+   "species": "Regidrago",
+   "item": "Lum Berry",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Outrage",
+    "Dragon Dance",
+    "Earthquake",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 29,
+  "kind": "poke",
+  "name": "Regidrago",
+  "elements": [
+   29
+  ],
+  "set": {
+   "species": "Regidrago",
+   "item": "Choice Scarf",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dragon Energy",
+    "Draco Meteor",
+    "Earthquake",
+    "Outrage"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 30,
+  "kind": "poke",
+  "name": "Grafaiai",
+  "elements": [
+   30
+  ],
+  "set": {
+   "species": "Grafaiai",
+   "item": "Assault Vest",
+   "ability": "Poison Touch",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Super Fang",
+    "U-turn",
+    "Gunk Shot",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 31,
+  "kind": "poke",
+  "name": "Grafaiai",
+  "elements": [
+   31
+  ],
+  "set": {
+   "species": "Grafaiai",
+   "item": "Life Orb",
+   "ability": "Prankster",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Encore",
+    "Knock Off",
+    "Parting Shot",
+    "Gunk Shot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 32,
+  "kind": "poke",
+  "name": "Flamigo",
+  "elements": [
+   32
+  ],
+  "set": {
+   "species": "Flamigo",
+   "item": "Choice Band",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Brave Bird",
+    "Throat Chop",
+    "Close Combat",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 33,
+  "kind": "poke",
+  "name": "Flamigo",
+  "elements": [
+   33
+  ],
+  "set": {
+   "species": "Flamigo",
+   "item": "Life Orb",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Swords Dance",
+    "Brave Bird",
+    "Close Combat",
+    "Roost"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 34,
+  "kind": "poke",
+  "name": "Dondozo",
+  "elements": [
+   34
+  ],
+  "set": {
+   "species": "Dondozo",
+   "item": "Leftovers",
+   "ability": "Unaware",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Sleep Talk",
+    "Curse",
+    "Rest",
+    "Wave Crash"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 35,
+  "kind": "poke",
+  "name": "Tatsugiri",
+  "elements": [
+   35
+  ],
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Life Orb",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Nasty Plot",
+    "Rapid Spin",
+    "Surf",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 36,
+  "kind": "poke",
+  "name": "Tatsugiri",
+  "elements": [
+   36
+  ],
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Life Orb",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Rapid Spin",
+    "Hydro Pump",
+    "Draco Meteor",
+    "Nasty Plot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 37,
+  "kind": "poke",
+  "name": "Latias-Mega",
+  "elements": [
+   37
+  ],
+  "set": {
+   "species": "Latias",
+   "item": "Latiasite",
+   "ability": "Levitate",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Recover",
+    "Calm Mind",
+    "Mist Ball",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 38,
+  "kind": "poke",
+  "name": "Latios-Mega",
+  "elements": [
+   38
+  ],
+  "set": {
+   "species": "Latios",
+   "item": "Latiosite",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Luster Purge",
+    "Draco Meteor",
+    "Future Sight",
+    "Calm Mind"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 39,
+  "kind": "poke",
+  "name": "Heatran-Mega",
+  "elements": [
+   39
+  ],
+  "set": {
+   "species": "Heatran",
+   "item": "Heatranite",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Lava Plume",
+    "Earth Power",
+    "Heavy Slam",
+    "Stealth Rock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 40,
+  "kind": "poke",
+  "name": "Tatsugiri-Curly-Mega",
+  "elements": [
+   40
+  ],
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Tatsugirinite",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Rapid Spin",
+    "Surf",
+    "Nasty Plot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 41,
+  "kind": "poke",
+  "name": "Tatsugiri-Curly-Mega",
+  "elements": [
+   41
+  ],
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Tatsugirinite",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Draco Meteor",
+    "Nasty Plot",
+    "Rapid Spin",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "fid": 42,
+  "kind": "item",
+  "name": "Mirror Herb",
+  "elements": [
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51
+  ]
+ },
+ {
+  "fid": 43,
+  "kind": "item",
+  "name": "Adrenaline Orb",
+  "elements": [
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61
+  ]
+ },
+ {
+  "fid": 44,
+  "kind": "item",
+  "name": "Choice Band",
+  "elements": [
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ]
+ },
+ {
+  "fid": 45,
+  "kind": "item",
+  "name": "Assault Vest",
+  "elements": [
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81
+  ]
+ },
+ {
+  "fid": 46,
+  "kind": "item",
+  "name": "Weakness Policy",
+  "elements": [
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91
+  ]
+ },
+ {
+  "fid": 47,
+  "kind": "item",
+  "name": "Choice Specs",
+  "elements": [
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101
+  ]
+ }
+]
