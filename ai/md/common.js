@@ -48,4 +48,12 @@ function gameLine(ours,must,g,R,iters,view){
   const bt=swap?newBattle(B,A,[g,1+(g%9973),1,1]):newBattle(A,B,[g,1+(g%9973),1,1]);
   return {line:`${stateOf(bt)}\t${swap?s6t:s6o}\t${swap?s6o:s6t}\t1\t${iters||2000}\t8\t${Math.floor(R.r()*1e9)}`,rank:t.rank,kind:os.kind[0],swap};
 }
-module.exports={S,Dex,T,SEL,jpOf,isMega,spid,base,toSet,jpName,makeRng,oppSelect,gameLine};
+// 相手を指定して1試合：opp={mons,order,kind}（order は相手の出す3体、先頭が先発）
+function gameLineVs(ours,must,g,R,opp,iters){
+  const rest=R.shuffle([...Array(ours.length).keys()].filter(i=>i!==must)).slice(0,2);
+  const tr=R.shuffle([must,...rest]); const A=tr.map(i=>ours[i]), B=opp.order.map(i=>toSet(opp.mons[i]));
+  const swap=g%2===1; const s6o=ours.map(spid).join(','), s6t=opp.mons.map(spid).join(',');
+  const bt=swap?newBattle(B,A,[g,1+(g%9973),1,1]):newBattle(A,B,[g,1+(g%9973),1,1]);
+  return {line:`${stateOf(bt)}\t${swap?s6t:s6o}\t${swap?s6o:s6t}\t1\t${iters||2000}\t8\t${Math.floor(R.r()*1e9)}`,swap};
+}
+module.exports={gameLineVs,S,Dex,T,SEL,jpOf,isMega,spid,base,toSet,jpName,makeRng,oppSelect,gameLine};

@@ -6,7 +6,8 @@
 // 出力：1行目にJSON（各試合の key・swap）、2行目以降に pegame の入力行
 const C=require('./common'); const {Dex,T,toSet,base,makeRng,gameLine}=C; const fs=require('fs');
 const [mode,kS,KS,nS,seedS,planF]=process.argv.slice(2); const k=+kS,K=+KS,n=+nS; const R=makeRng(+seedS);
-const EL=JSON.parse(fs.readFileSync(__dirname+'/elements.json')); const FQ=JSON.parse(fs.readFileSync(__dirname+'/freq_elems.json'));
+// 番号2・3の材料は、その計算のときだけ読む
+const EL=(mode==='P2')?JSON.parse(fs.readFileSync(__dirname+'/elements.json')):[]; const FQ=(mode==='P3')?JSON.parse(fs.readFileSync(__dirname+'/freq_elems.json')):[];
 const SH=JSON.parse(fs.readFileSync(__dirname+'/../megascr/shells.json'));
 const meta=[], lines=[]; let g=0;
 const conflict=(a,b)=>base(a)===base(b)||Dex.items.get(a.item).id===Dex.items.get(b.item).id;
@@ -31,6 +32,30 @@ if(mode==='P2'){
   TM.forEach((tm,ti)=>{ if(ti%K!==k) return; const mons=tm.mons.map(toSet);
     TRIOS.forEach((tr,j)=>{ if(tr.some(i=>i>=mons.length)) return; const sub=tr.map(i=>mons[i]);
       for(let i=0;i<n;i++){ const x=gameLine(sub,0,g++,R,undefined,mons); lines.push(x.line); meta.push({key:`${tm.tid}|${j}`,swap:x.swap,rank:x.rank,kind:x.kind}); } }); });
+} else if(mode==='P7'){
+  // 番号7：メガの型ごとに、共通の5体の組2つに入れて、環境イと環境エの相手と n 試合ずつ。メガは必ず選出
+  // 環境イ：M-Cの206構築50%（記事の選出）・アで作る構築25%・イで作る構築25%（どちらも番号6の基本選出）。環境エ：1,000構築（基本選出）
+  const MS=JSON.parse(fs.readFileSync(__dirname+'/mega7_sets.json')); const B=JSON.parse(fs.readFileSync(__dirname+'/base_selection.json'));
+  const A=JSON.parse(fs.readFileSync(__dirname+'/A_teams.json')), I=JSON.parse(fs.readFileSync(__dirname+'/I_teams.json')), EN=JSON.parse(fs.readFileSync(__dirname+'/envE_teams.json'));
+  const withBase=(mons,tid)=>{ const tr=B[tid].trio; const lead=R.pick(tr); return {mons,order:[lead,...tr.filter(i=>i!==lead)],kind:'基本'}; };
+  const oppI=(ourJp)=>{ const r=R.r();
+    if(r<0.5){ const t=R.pick(T); const os=C.oppSelect(t,ourJp,R); return {mons:t.mons,order:os.order,kind:'M'+os.kind[0],tag:'M:'+t.rank}; }
+    if(r<0.75){ const t=R.pick(A); return {...withBase(t.mons,'A:'+t.rank),kind:'ア',tag:'A:'+t.rank}; }
+    const t=R.pick(I); return {...withBase(t.mons,t.tid),kind:'イ',tag:t.tid}; };
+  const oppE=()=>{ const t=R.pick(EN); return {...withBase(t.mons,'E:'+t.id),kind:'エ',tag:'E:'+t.id}; };
+  MS.forEach((ms,si)=>{ if(si%K!==k) return;
+    for(const sh of ['shell1','shell2']){
+      const mem=SH[sh].map(toSet); const alt=toSet(SH[sh+'_alt']);
+      const team=[ms.set]; for(const m of mem){ if(conflict(m,ms.set)){ if(!conflict(alt,ms.set)&&!team.some(x=>conflict(x,alt))) team.push(alt); } else team.push(m); }
+      const ourJp=team.map(C.jpName).filter(Boolean);
+      for(const env of ['I','E']) for(let i=0;i<n;i++){ const opp=env==='I'?oppI(ourJp):oppE(); const x=C.gameLineVs(team,0,g++,R,opp);
+        lines.push(x.line); meta.push({key:`${si}|${sh}|${env}`,swap:x.swap,rank:opp.tag,kind:opp.kind}); } } });
+} else if(mode==='P5'){
+  // 構築ごとの変更の評価：一覧 [{key,rank,slot,set,n}] の各行で、M-Cの構築の slot 番を set に替え（set が無ければもとのまま）、
+  // その枠を必ず選出して、M-Cの206構築と n 試合。使い方: P5 <範囲k> <範囲の数K> <使わない> <種> <一覧>
+  const EN=JSON.parse(fs.readFileSync(planF));
+  EN.forEach((e,ei)=>{ if(ei%K!==k) return; const t=T.find(x=>x.rank===e.rank); const mons=t.mons.map(toSet); if(e.set) mons[e.slot]={...e.set};
+    for(let i=0;i<e.n;i++){ const x=gameLine(mons,e.slot,g++,R); lines.push(x.line); meta.push({key:e.key,swap:x.swap,rank:x.rank,kind:x.kind}); } });
 } else if(mode==='P3'){
   const plan=JSON.parse(fs.readFileSync(planF));
   plan.forEach((p,pi)=>{ if(pi%K!==k) return; const t=T.find(x=>x.rank===p.rank); const f=FQ[p.fid];

@@ -1,0 +1,173 @@
+name: M-D 構築ごとに合う変更を選ぶ
+
+on:
+  push:
+    branches: [main]
+    paths: ['ai/**', '.github/workflows/mdteam.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PSROOT: ${{ github.workspace }}/ps
+  PEGAME: ${{ github.workspace }}/pebench/target/release/pegame
+  CANDS: ${{ github.workspace }}/ai/md/cands_md9.txt
+
+jobs:
+  # 1段目：すべての候補と、候補が使う枠のもとの構築を8試合ずつ（40分割）
+  r1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash ai/md/setup.sh
+      - run: python3 ai/md/round.py r1 e1.json
+      - run: python3 ai/md/run_md.py R1_${{ matrix.chunk }}.jsonl P5 ${{ matrix.chunk }} 40 0 $((61000 + ${{ matrix.chunk }})) e1.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "R1-${{ matrix.chunk }}", path: "R1_*.jsonl" }
+
+  sel1:
+    needs: r1
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "R1-*", path: res, merge-multiple: true }
+      - run: python3 ai/md/round.py r2 res e2.json
+      - uses: actions/upload-artifact@v4
+        with: { name: e2, path: e2.json }
+
+  # 2段目：上位8候補と、その枠のもとの構築を40試合ずつ
+  r2:
+    needs: sel1
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash ai/md/setup.sh
+      - uses: actions/download-artifact@v4
+        with: { name: e2, path: . }
+      - run: python3 ai/md/run_md.py R2_${{ matrix.chunk }}.jsonl P5 ${{ matrix.chunk }} 40 0 $((62000 + ${{ matrix.chunk }})) e2.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "R2-${{ matrix.chunk }}", path: "R2_*.jsonl" }
+
+  sel2:
+    needs: r2
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "R[12]-*", path: res, merge-multiple: true }
+      - run: python3 ai/md/round.py r3 res e3.json
+      - uses: actions/upload-artifact@v4
+        with: { name: e3, path: e3.json }
+
+  # 3段目：上位2候補と、その枠のもとの構築を160試合ずつ
+  r3:
+    needs: sel2
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash ai/md/setup.sh
+      - uses: actions/download-artifact@v4
+        with: { name: e3, path: . }
+      - run: python3 ai/md/run_md.py R3_${{ matrix.chunk }}.jsonl P5 ${{ matrix.chunk }} 40 0 $((63000 + ${{ matrix.chunk }})) e3.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "R3-${{ matrix.chunk }}", path: "R3_*.jsonl" }
+
+  # 採用を決める（空の構築から基準θを決め、やり直しの一致を数える）
+  decide:
+    needs: r3
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "R[123]-*", path: res, merge-multiple: true }
+      - run: python3 ai/md/round.py decide res out
+      - uses: actions/upload-artifact@v4
+        with: { name: decided, path: out }
+
+  # 基本選出の計算し直し：アで作る構築206と環境エ1,000（3体の組20通り × 4試合）
+  q6:
+    needs: decide
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash ai/md/setup.sh
+      - uses: actions/download-artifact@v4
+        with: { name: decided, path: out }
+      - run: echo '[]' > noI.json && python3 ai/md/teams_p6.py out/A3_teams.json noI.json teams6.json
+      - run: python3 ai/md/run_md.py Q6_${{ matrix.chunk }}.jsonl P6 ${{ matrix.chunk }} 20 4 $((66000 + ${{ matrix.chunk }})) teams6.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "Q6-${{ matrix.chunk }}", path: "Q6_*.jsonl" }
+
+  # 途中で止まっても、そこまでの結果をリポジトリに保存する
+  collect:
+    needs: [r1, sel1, r2, sel2, r3, decide, q6]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "R[123]-*", path: res, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "Q6-*", path: res6, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: decided, path: out }
+      - name: 結果をまとめてリポジトリに保存
+        run: |
+          mkdir -p results
+          ls res | wc -l; ls res6 | wc -l
+          cat res/R1_*.jsonl > results/md_r1.jsonl || true
+          cat res/R2_*.jsonl > results/md_r2.jsonl || true
+          cat res/R3_*.jsonl > results/md_r3.jsonl || true
+          cat res6/Q6_*.jsonl > results/md_q6.jsonl || true
+          cp out/A3_teams.json out/team_report.json results/ 2>/dev/null || true
+          python3 ai/md/base_p6.py res6 base_new.json && python3 ai/md/merge_base.py base_new.json results/base_selection3.json || echo "基本選出はまだ出せない"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add results
+          git commit -m "M-D 構築ごとに合う変更の結果" || echo "変更なし"
+          git push
