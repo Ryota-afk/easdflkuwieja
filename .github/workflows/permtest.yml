@@ -1,0 +1,7 @@
+name: 書き込みの確認
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
