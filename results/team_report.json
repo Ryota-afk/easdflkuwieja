@@ -1,0 +1,85 @@
+{
+ "採用の基準θ（空の構築の95%点）": 0.1298076923076923,
+ "空の構築の最後の改善幅": [
+  0.1298076923076923
+ ],
+ "採用した構築": 35,
+ "対照の候補がθを超えた構築": 0,
+ "やり直しの一致": "2/4",
+ "やり直しの中身": [
+  {
+   "rank": 731,
+   "1回目": "M-Cのまま",
+   "2回目": "M-Cのまま"
+  },
+  {
+   "rank": 879,
+   "1回目": "M-Cのまま",
+   "2回目": "M-Cのまま"
+  },
+  {
+   "rank": 93,
+   "1回目": "2番をHeatran（Choice Specs）に",
+   "2回目": "M-Cのまま"
+  },
+  {
+   "rank": 149,
+   "1回目": "2番をMimikyu（Adrenaline Orb）に",
+   "2回目": "M-Cのまま"
+  }
+ ],
+ "採用された変更の数": [
+  [
+   "Heatranに",
+   16
+  ],
+  [
+   "Heatran（Choice Scarf）に",
+   5
+  ],
+  [
+   "Heatran（Choice Specs）に",
+   3
+  ],
+  [
+   "Porygon-Z（Choice Specs）に",
+   2
+  ],
+  [
+   "Heatran（Assault Vest）に",
+   1
+  ],
+  [
+   "Meowscarada（Choice Band）に",
+   1
+  ],
+  [
+   "Ninetales-Alola（Choice Specs）に",
+   1
+  ],
+  [
+   "Terrakionに",
+   1
+  ],
+  [
+   "Mimikyu（Adrenaline Orb）に",
+   1
+  ],
+  [
+   "Dondozoに",
+   1
+  ],
+  [
+   "Rotom-Wash（Choice Specs）に",
+   1
+  ],
+  [
+   "Greninja-Bond（Choice Specs）に",
+   1
+  ],
+  [
+   "Hydreigon（Assault Vest）に",
+   1
+  ]
+ ]
+}
