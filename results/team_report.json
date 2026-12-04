@@ -1,56 +1,65 @@
 {
- "採用の基準θ（空の構築の95%点）": 0.1298076923076923,
+ "採用の基準θ（空の構築の95%点）": -0.0625,
  "空の構築の最後の改善幅": [
-  0.1298076923076923
+  -0.0625
  ],
- "採用した構築": 35,
- "対照の候補がθを超えた構築": 0,
- "やり直しの一致": "2/4",
+ "採用した構築": 58,
+ "対照の候補がθを超えた構築": 7,
+ "やり直しの一致": "0/1",
  "やり直しの中身": [
   {
-   "rank": 731,
-   "1回目": "M-Cのまま",
-   "2回目": "M-Cのまま"
-  },
-  {
-   "rank": 879,
-   "1回目": "M-Cのまま",
-   "2回目": "M-Cのまま"
-  },
-  {
-   "rank": 93,
-   "1回目": "2番をHeatran（Choice Specs）に",
-   "2回目": "M-Cのまま"
-  },
-  {
-   "rank": 149,
-   "1回目": "2番をMimikyu（Adrenaline Orb）に",
-   "2回目": "M-Cのまま"
+   "rank": 77,
+   "1回目": "4番をNinetales-Alola（Choice Specs）に",
+   "2回目": "4番をNinetales-Alola（Assault Vest）に"
   }
  ],
  "採用された変更の数": [
   [
-   "Heatranに",
-   16
-  ],
-  [
-   "Heatran（Choice Scarf）に",
-   5
+   "Heatran（Assault Vest）に",
+   8
   ],
   [
    "Heatran（Choice Specs）に",
-   3
+   6
   ],
   [
    "Porygon-Z（Choice Specs）に",
+   3
+  ],
+  [
+   "Heatran（Choice Scarf）に",
+   3
+  ],
+  [
+   "Terrakionに",
+   3
+  ],
+  [
+   "Heatranに",
    2
   ],
   [
-   "Heatran（Assault Vest）に",
+   "Greninja-Bond（Assault Vest）に",
+   2
+  ],
+  [
+   "Basculegion（Choice Band）に",
+   2
+  ],
+  [
+   "Latiosに",
+   2
+  ],
+  [
+   "Garchomp（Choice Band）に",
+   2
+  ],
+  [
+   "Regirockに",
    1
   ],
   [
-   "Meowscarada（Choice Band）に",
+   "Corviknight（Weakness Policy）に",
    1
   ],
   [
@@ -58,11 +67,11 @@
    1
   ],
   [
-   "Terrakionに",
+   "Meowscarada（Choice Band）に",
    1
   ],
   [
-   "Mimikyu（Adrenaline Orb）に",
+   "Cobalionに",
    1
   ],
   [
@@ -70,7 +79,51 @@
    1
   ],
   [
-   "Rotom-Wash（Choice Specs）に",
+   "Vanilluxe（Choice Specs）に",
+   1
+  ],
+  [
+   "Terrakion（Choice Scarf）に",
+   1
+  ],
+  [
+   "Flamigo（Choice Scarf）に",
+   1
+  ],
+  [
+   "Rotom-Heat（Assault Vest）に",
+   1
+  ],
+  [
+   "Mimikyu（Assault Vest）に",
+   1
+  ],
+  [
+   "Garchomp（Assault Vest）に",
+   1
+  ],
+  [
+   "Samurott-Hisui（Assault Vest）に",
+   1
+  ],
+  [
+   "Mimikyu（Weakness Policy）に",
+   1
+  ],
+  [
+   "Latios（Assault Vest）に",
+   1
+  ],
+  [
+   "Hydreigon（Choice Specs）に",
+   1
+  ],
+  [
+   "Terrakion（Choice Band）に",
+   1
+  ],
+  [
+   "Cryogonal（Choice Scarf）に",
    1
   ],
   [
@@ -78,7 +131,27 @@
    1
   ],
   [
+   "Rillaboom（Choice Band）に",
+   1
+  ],
+  [
+   "Regidragoに",
+   1
+  ],
+  [
+   "Regigigasに",
+   1
+  ],
+  [
    "Hydreigon（Assault Vest）に",
+   1
+  ],
+  [
+   "Hippowdon（Choice Band）に",
+   1
+  ],
+  [
+   "Hippowdon（Assault Vest）に",
    1
   ]
  ]
