@@ -45,10 +45,15 @@ fn belief(st: &State, me: usize, kn: &Knowledge, opp6: &Vec<String>, cands: &Has
             if rest.is_empty() { kn.base[j].clone() } else { let k = rest[rng.below(rest.len())].clone(); used.push(k.clone()); k }
         };
         let Some(list) = cands.get(&key) else { continue };
-        let ok: Vec<&Cand> = list.iter().filter(|c| kn.moves[j].iter().all(|m| c.moves.contains(m))
-            && (!tp.mega_evolved || !kn.seen[j] || c.item == tp.item)).collect();
+        // ふうせんは場に出た時点で表示される：見えた相手は、ふうせんを持つかどうかが分かっている（割れて持ち物が無いときは制約なし）
+        let bal = kn.seen[j] && tp.item == Items::AIRBALLOON;
+        let nobal = kn.seen[j] && tp.item != Items::AIRBALLOON && tp.item != Items::NONE;
+        let base_ok = |c: &&Cand| kn.moves[j].iter().all(|m| c.moves.contains(m)) && (!tp.mega_evolved || !kn.seen[j] || c.item == tp.item);
+        let mut ok: Vec<&Cand> = list.iter().filter(|c| base_ok(c) && (!bal || c.item == Items::AIRBALLOON) && (!nobal || c.item != Items::AIRBALLOON)).collect();
+        if ok.is_empty() { ok = list.iter().filter(|c| base_ok(c)).collect(); }
         let Some(c) = sample_cand(&ok, rng) else { continue };
         let mut p = c.p.clone();
+        if bal { p.item = Items::AIRBALLOON; } else if nobal && p.item == Items::AIRBALLOON { p.item = tp.item; }
         if kn.seen[j] {
             p.hp = if tp.hp <= 0 { 0 } else { (((tp.hp as f32 / tp.maxhp as f32) * p.maxhp as f32).round() as i16).max(1) };
             p.status = tp.status; p.rest_turns = tp.rest_turns; p.sleep_turns = tp.sleep_turns;
